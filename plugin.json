@@ -1,0 +1,19 @@
+{
+  "name": "supernote-extract",
+  "description": "Copilot CLI skill for extracting and transcribing handwritten Supernote .note pages",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ade Bateman",
+    "url": "https://github.com/adrianba"
+  },
+  "homepage": "https://github.com/adrianba/supernote-extract",
+  "repository": "https://github.com/adrianba/supernote-extract",
+  "license": "MIT",
+  "keywords": [
+    "supernote",
+    "handwriting",
+    "ocr",
+    "note",
+    "uvx"
+  ]
+}
